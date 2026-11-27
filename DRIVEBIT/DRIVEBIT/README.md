@@ -315,17 +315,3 @@ Funcionamiento completo del modo 1 en la Zybo Z7-10 con la LCD y los seis botone
 
 ---
 
-## 9. Estructura del repositorio
-
-```
-DRIVEBIT/
-├── README.md
-├── hw/
-│   ├── Entrenador_Reflejos_Final.xsa   # Plataforma de hardware exportada de Vivado (incluye el bitstream)
-│   └── reflejos.xdc                    # Asignación de pines
-├── sw/
-│   ├── main.c                          # Modo 1: botones y LCD
-│   └── pruebas/
-│       └── prueba_lcd_botones.c        # Prueba de la LCD y los 6 botones
-└── imgs/                               # Diseño y fabricación de la consola
-```
