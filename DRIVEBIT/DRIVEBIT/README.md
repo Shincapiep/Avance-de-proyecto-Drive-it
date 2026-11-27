@@ -2,7 +2,7 @@
 
 - **Asignatura:** Electrónica Digital II
 - **Semestre:** 2026-2
-- **Docente:** Diego Alexander Tibaduiza Burgos
+- **Docente:** Diego Alexander Tibaduiza Burgos - Jose Manuel Velasquez Sotelo
 - **Plataforma:** Digilent Zybo Z7-10 (SoC Zynq-7000, `xc7z010clg400-1`)
 
 ## Integrantes del equipo
