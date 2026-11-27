@@ -23,7 +23,6 @@
 6. [Software: unidad de control y lógica de entrenamiento](#6-software-unidad-de-control-y-lógica-de-entrenamiento)
 7. [Pruebas y evidencias](#7-pruebas-y-evidencias)
 8. [Trabajo pendiente](#8-trabajo-pendiente)
-9. [Estructura del repositorio](#9-estructura-del-repositorio)
 
 ---
 
