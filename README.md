@@ -87,7 +87,7 @@ Diseñar e implementar en FPGA una plataforma digital orientada al entrenamiento
 
 La consola se pensó como un puesto de conducción: en la parte superior, la LCD y el botón 1; en el escalón intermedio, los botones 2 a 5; en la parte frontal inclinada, el volante con el encoder; y en el costado, las conexiones y la palanca.
 
-![Bosquejo inicial](imgs/bosquejo_idea.jpg)
+![Bosquejo inicial](DRIVEBIT/DRIVEBIT/imgs/bosquejo_idea.jpg)
 
 ### 4.2 Diseño en CAD y visualización 3D
 
