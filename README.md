@@ -87,27 +87,27 @@ Diseñar e implementar en FPGA una plataforma digital orientada al entrenamiento
 
 La consola se pensó como un puesto de conducción: en la parte superior, la LCD y el botón 1; en el escalón intermedio, los botones 2 a 5; en la parte frontal inclinada, el volante con el encoder; y en el costado, las conexiones y la palanca.
 
-![Bosquejo inicial](DRIVEBIT/DRIVEBIT/imgs/bosquejo_idea.jpg)
+![Bosquejo inicial](DRIVEBIT/DRIVEBIT/DRIVEBIT/DRIVEBIT/imgs/bosquejo_idea.jpg)
 
 ### 4.2 Diseño en CAD y visualización 3D
 
 Las piezas se diseñaron en AutoCAD con uniones tipo *finger joint* para ensamblarlas sin tornillos. El diseño incluye los agujeros de 33 mm para los botones arcade, la ventana de la LCD (8 × 3,5 cm de marco externo y 7 × 2,5 cm de área visible) y el volante.
 
-![Diseño en AutoCAD](imgs/diseno_autocad.jpg)
+![Diseño en AutoCAD](DRIVEBIT/DRIVEBIT/imgs/diseno_autocad.jpg)
 
-![Visualización 3D](imgs/visualizacion_3d.jpg)
+![Visualización 3D](DRIVEBIT/DRIVEBIT/imgs/visualizacion_3d.jpg)
 
 ### 4.3 Corte láser
 
 Las piezas se cortaron en láser en MDF de 3 mm.
 
-![Piezas cortadas en láser](imgs/corte_laser.jpg)
+![Piezas cortadas en láser](DRIVEBIT/DRIVEBIT/imgs/corte_laser.jpg)
 
 ### 4.4 Prueba de ajuste
 
 Se verificó que los botones arcade de 33 mm ajustan correctamente en los agujeros cortados.
 
-![Prueba de ajuste de los botones](imgs/prueba_ajuste.png)
+![Prueba de ajuste de los botones](DRIVEBIT/DRIVEBIT/imgs/prueba_ajuste.png)
 
 ---
 
@@ -141,7 +141,7 @@ flowchart LR
     TMR -- "pwm0" --> SERVO["servo_pwm<br/>servomotor"]
 ```
 
-> _[Agregar captura del Block Design de Vivado: `imgs/block_design.png`]_
+> _[Agregar captura del Block Design de Vivado: `DRIVEBIT/DRIVEBIT/imgs/block_design.png`]_
 
 ### 5.2 Bloques del sistema
 
@@ -168,7 +168,7 @@ Tomado del archivo `hw/Entrenador_Reflejos_Final.xsa`. Cada periférico ocupa 4 
 | `axi_iic_0` | `0x4160_0000` | `0x4160_0FFF` | 4K |
 | `axi_timer_0` | `0x4280_0000` | `0x4280_0FFF` | 4K |
 
-> _[Agregar captura del Address Editor de Vivado: `imgs/ _editor.png`]_
+> _[Agregar captura del Address Editor de Vivado: `DRIVEBIT/DRIVEBIT/imgs/ _editor.png`]_
 
 Registros del AXI GPIO usados por el programa:
 
