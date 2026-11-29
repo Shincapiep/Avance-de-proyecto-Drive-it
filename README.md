@@ -137,7 +137,7 @@ flowchart LR
     IIC <-- "SDA / SCL · 100 kHz" --> LCD["LCD 16×2<br/>PCF8574 (0x27)"]
     TMR -- "pwm0" --> SERVO["servo_pwm<br/>servomotor"]
 ```
-![blockDesign Vivado](DRIVEBIT/DRIVEBIT/imgs/DiagramaBloques.jpeg)
+![blockDesign Vivado](DRIVEBIT/DRIVEBIT/imgs/BlockDesign.png)
 
 ### 5.2 Bloques del sistema
 
@@ -164,7 +164,7 @@ Tomado del archivo `hw/Entrenador_Reflejos_Final.xsa`. Cada periférico ocupa 4 
 | `axi_iic_0` | `0x4160_0000` | `0x4160_0FFF` | 4K |
 | `axi_timer_0` | `0x4280_0000` | `0x4280_0FFF` | 4K |
 
-![AddresEditor](DRIVEBIT/DRIVEBIT/imgs/AdressEditor.png)
+![AddresEditor](DRIVEBIT/DRIVEBIT/imgs/AddresEditor.png)
 
 Registros del AXI GPIO usados por el programa:
 
