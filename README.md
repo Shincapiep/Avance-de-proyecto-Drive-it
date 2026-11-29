@@ -133,7 +133,6 @@ flowchart LR
     G0 -- "canal 1 (salida, 6 bits)" --> LED["leds_12V[5:0]<br/>LEDs de los botones"]
     BTN["botones_n[5:0]<br/>6 botones arcade"] -- "canal 2 (entrada, 6 bits)" --> G0
     IR["sensores_ir[3:0]"] -- "canal 1 (entrada, 4 bits)" --> G1
-    PED["pedales_n[1:0]<br/>freno y acelerador"] -- "canal 2 (entrada, 2 bits)" --> G1
     ENC["encoder[2:0]<br/>KY-040"] -- "canal 1 (entrada, 3 bits)" --> G2
     IIC <-- "SDA / SCL · 100 kHz" --> LCD["LCD 16×2<br/>PCF8574 (0x27)"]
     TMR -- "pwm0" --> SERVO["servo_pwm<br/>servomotor"]
@@ -178,7 +177,7 @@ Registros del AXI GPIO usados por el programa:
 
 ### 5.4 Asignación de pines (`hw/reflejos.xdc`)
 
-Todos los periféricos externos se conectan a los puertos Pmod de la PL (JC, JD y JE). Las entradas de botones, pedales y encoder tienen la resistencia de *pull-up* interna habilitada, porque son activas en bajo: al presionarlas se conectan a tierra.
+Todos los periféricos externos se conectan a los puertos Pmod de la PL (JC, JD y JE). Las entradas de botones y encoder tienen la resistencia de *pull-up* interna habilitada, porque son activas en bajo: al presionarlas se conectan a tierra.
 
 | Señal | Pin | Pmod | Periférico |
 |---|---|---|---|
@@ -189,7 +188,6 @@ Todos los periféricos externos se conectan a los puertos Pmod de la PL (JC, JD 
 | `botones_n[4]` / `leds_12V[4]` | V15 / W15 | JC1 / JC2 | Botón 5 y su LED |
 | `botones_n[5]` / `leds_12V[5]` | T11 / T10 | JC3 / JC4 | Botón 6 y su LED |
 | `sensores_ir[0..3]` | W14, Y14, T12, U12 | JC7–JC10 | Sensores infrarrojos |
-| `pedales_n[0..1]` | T14, T15 | JD1, JD2 | Pedales |
 | `encoder[0..2]` | P14, R14, U14 | JD3, JD4, JD7 | Encoder KY-040 |
 | `servo_pwm` | U15 | JD8 | Servomotor |
 | `lcd_i2c_sda` / `lcd_i2c_scl` | V17 / V18 | JD9 / JD10 | LCD I2C |
@@ -303,7 +301,7 @@ Funcionamiento completo del modo 1 en la Zybo Z7-10 con la LCD y los seis botone
 | 1 | Ensamblar la consola e instalar el cableado, los botones, la LCD y el volante |
 | 2 | Implementar los modos 2 (lógico) y 3 (manejo) |
 | 3 | Calcular y guardar el tiempo de reacción de cada respuesta (instante de la pulsación menos instante en que se encendió el LED), y mostrar el promedio y el mejor tiempo al final de la partida |
-| 4 | Leer el encoder, los pedales y los sensores IR, y generar el PWM del servomotor para el indicador de puntaje |
+| 4 | Leer el encoder y los sensores IR, y generar el PWM del servomotor para el indicador de puntaje |
 | 5 | Realizar pruebas con usuarios y analizar los tiempos de reacción por nivel |
 
 ---
