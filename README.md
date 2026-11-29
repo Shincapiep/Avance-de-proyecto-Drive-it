@@ -72,7 +72,7 @@ Diseñar e implementar en FPGA una plataforma digital orientada al entrenamiento
 | # | Objetivo específico | Logrado | Pendiente | Avance |
 |---|---|---|---|---|
 | 1 | Interfaz física | Bosquejo, diseño en AutoCAD, visualización 3D, corte láser en MDF de 3 mm y prueba de ajuste de los botones. Asignación de pines de todos los periféricos | Ensamble final y cableado dentro de la consola | 60 % |
-| 2 | Unidad de control y lógica de entrenamiento | Máquina de estados completa del modo 1: menú, selección de modo, 4 niveles de dificultad, juego y resultado | Modos | 60 % |
+| 2 | Unidad de control y lógica de entrenamiento | Máquina de estados completa del modo 1: menú, selección de modo, 4 niveles de dificultad, juego y resultado, diagrama de bloques integrando todos los periféricos | Desarrollo de modo de conduccion en vitis | 60 % |
 | 3 | Procesamiento temporal y almacenamiento | Base de tiempo con el temporizador global del Cortex-A9, antirrebote por software de 20 ms, tiempos límite por nivel y conteo de aciertos | Guardar y mostrar el tiempo de reacción de cada respuesta y su promedio | 40 % |
 | 4 | Integración y verificación de la arquitectura | SoC con PS, 3 AXI GPIO, AXI IIC y AXI Timer; restricciones de todos los periféricos; bitstream y plataforma en Vitis; modo 1 verificado en la tarjeta | Software para encoder, sensores IR y servomotor | 65 % |
 | 5 | Evaluación del desempeño | Pruebas funcionales preliminares en Arduino y en la FPGA | Pruebas con usuarios y análisis de los tiempos | 15 % |
