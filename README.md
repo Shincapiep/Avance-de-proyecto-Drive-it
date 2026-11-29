@@ -140,8 +140,7 @@ flowchart LR
     IIC <-- "SDA / SCL · 100 kHz" --> LCD["LCD 16×2<br/>PCF8574 (0x27)"]
     TMR -- "pwm0" --> SERVO["servo_pwm<br/>servomotor"]
 ```
-
-> _[Agregar captura del Block Design de Vivado: `DRIVEBIT/DRIVEBIT/imgs/block_design.png`]_
+![blockDesign Vivado](DRIVEBIT/DRIVEBIT/imgs/DiagramaBloques.jpeg)
 
 ### 5.2 Bloques del sistema
 
