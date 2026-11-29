@@ -167,7 +167,7 @@ Tomado del archivo `hw/Entrenador_Reflejos_Final.xsa`. Cada periférico ocupa 4 
 | `axi_iic_0` | `0x4160_0000` | `0x4160_0FFF` | 4K |
 | `axi_timer_0` | `0x4280_0000` | `0x4280_0FFF` | 4K |
 
-> _[Agregar captura del Address Editor de Vivado: `DRIVEBIT/DRIVEBIT/imgs/ _editor.png`]_
+![AddresEditor](DRIVEBIT/DRIVEBIT/imgs/AdressEditor.png)
 
 Registros del AXI GPIO usados por el programa:
 
