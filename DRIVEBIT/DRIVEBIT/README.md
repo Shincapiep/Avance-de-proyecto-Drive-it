@@ -1,4 +1,4 @@
-# DRIVEBIT: entrenador de tiempos de reacción para conductores sobre FPGA
+# DRIVE IT: entrenador de tiempos de reacción para conductores sobre FPGA
 
 - **Asignatura:** Electrónica Digital II
 - **Semestre:** 2026-2
