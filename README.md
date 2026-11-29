@@ -148,7 +148,7 @@ flowchart LR
 | **Processor System Reset** | Sincroniza el reset del PS con el reloj de 50 MHz y lo distribuye a los periféricos |
 | **AXI SmartConnect** | Interconecta el procesador con los cinco periféricos según la dirección de cada acceso |
 | **axi_gpio_0** (doble canal) | Canal 1: 6 salidas para los LEDs de los botones. Canal 2: 6 entradas para los botones |
-| **axi_gpio_1** (doble canal) | Canal 1: 4 entradas para los sensores IR. Canal 2: 2 entradas para los pedales |
+| **axi_gpio_1** | Canal 1: 4 entradas para los sensores IR.|
 | **axi_gpio_2** | 3 entradas para el encoder del volante |
 | **axi_iic_0** | Controlador I2C a 100 kHz para la LCD |
 | **axi_timer_0** | Temporizador con salida PWM (`pwm0`) para el servomotor |
