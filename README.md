@@ -28,7 +28,7 @@
 
 ## 1. Descripción del proyecto
 
-**DRIVEBIT** es una plataforma digital para el entrenamiento psicomotor de conductores. Mide el tiempo de reacción y la coordinación mano-pie mediante ejercicios en los que el usuario debe responder a estímulos visuales en un tiempo límite.
+**DRIVE IT** es una plataforma digital para el entrenamiento psicomotor de conductores. Mide el tiempo de reacción y la coordinación mano-pie mediante ejercicios en los que el usuario debe responder a estímulos visuales en un tiempo límite.
 
 El sistema se implementa sobre la Zybo Z7-10 con una arquitectura de procesador establecida: el procesador **ARM Cortex-A9** del Zynq-7000 ejecuta la lógica de entrenamiento en C, y los periféricos de entrada y salida se implementan en la lógica programable (PL) y se conectan al procesador mediante el bus **AXI**.
 
@@ -39,7 +39,6 @@ Todo se integra en una consola de MDF con forma de puesto de conducción:
 | 6 botones arcade con LED | Entrada / salida | Respuesta del usuario y estímulo luminoso |
 | LCD 16×2 con adaptador I2C (PCF8574) | Salida | Menús, instrucciones y puntaje |
 | Encoder rotativo KY-040 en el volante | Entrada | Dirección de giro del volante |
-| 2 pedales (freno y acelerador) | Entrada | Coordinación mano-pie |
 | 4 sensores infrarrojos | Entrada | Detección adicional de respuesta |
 | Servomotor tipo tacómetro | Salida | Indicador analógico del puntaje |
 
@@ -48,7 +47,7 @@ Todo se integra en una consola de MDF con forma de puesto de conducción:
 | Modo | Descripción | Estado |
 |---|---|---|
 | **1. Reflejo (botones)** | Se enciende el LED de un botón al azar y el usuario debe presionarlo antes de que se agote el tiempo límite | **Implementado y probado en la FPGA** |
-| 2. Manejo | Órdenes de conducción en la LCD que se responden con volante y pedales | Pendiente |
+| 2. Manejo | Órdenes de conducción en la LCD que se responden con volante y pedales | Bolque y plataforma construida : Pendiente Implementacion de la aplicacion en FPGA |
 
 ---
 
@@ -75,7 +74,7 @@ Diseñar e implementar en FPGA una plataforma digital orientada al entrenamiento
 | 1 | Interfaz física | Bosquejo, diseño en AutoCAD, visualización 3D, corte láser en MDF de 3 mm y prueba de ajuste de los botones. Asignación de pines de todos los periféricos | Ensamble final y cableado dentro de la consola | 60 % |
 | 2 | Unidad de control y lógica de entrenamiento | Máquina de estados completa del modo 1: menú, selección de modo, 4 niveles de dificultad, juego y resultado | Modos 2 y 3 | 45 % |
 | 3 | Procesamiento temporal y almacenamiento | Base de tiempo con el temporizador global del Cortex-A9, antirrebote por software de 20 ms, tiempos límite por nivel y conteo de aciertos | Guardar y mostrar el tiempo de reacción de cada respuesta y su promedio | 40 % |
-| 4 | Integración y verificación de la arquitectura | SoC con PS, 3 AXI GPIO, AXI IIC y AXI Timer; restricciones de todos los periféricos; bitstream y plataforma en Vitis; modo 1 verificado en la tarjeta | Software para encoder, pedales, sensores IR y servomotor | 65 % |
+| 4 | Integración y verificación de la arquitectura | SoC con PS, 3 AXI GPIO, AXI IIC y AXI Timer; restricciones de todos los periféricos; bitstream y plataforma en Vitis; modo 1 verificado en la tarjeta | Software para encoder, sensores IR y servomotor | 65 % |
 | 5 | Evaluación del desempeño | Pruebas funcionales preliminares en Arduino y en la FPGA | Pruebas con usuarios y análisis de los tiempos | 15 % |
 
 ---
