@@ -28,7 +28,7 @@
 
 ## 1. Descripción del proyecto
 
-**DRIVEBIT** es una plataforma digital para el entrenamiento psicomotor de conductores. Mide el tiempo de reacción y la coordinación mano-pie mediante ejercicios en los que el usuario debe responder a estímulos visuales en un tiempo límite.
+**DRIVE IT** es una plataforma digital para el entrenamiento psicomotor de conductores. Mide el tiempo de reacción y la coordinación mano-pie mediante ejercicios en los que el usuario debe responder a estímulos visuales en un tiempo límite.
 
 El sistema se implementa sobre la Zybo Z7-10 con una arquitectura de procesador establecida: el procesador **ARM Cortex-A9** del Zynq-7000 ejecuta la lógica de entrenamiento en C, y los periféricos de entrada y salida se implementan en la lógica programable (PL) y se conectan al procesador mediante el bus **AXI**.
 
@@ -222,7 +222,7 @@ stateDiagram-v2
 
 | Estado | Qué muestra la LCD | Qué hace |
 |---|---|---|
-| `MENU_MODO` | "BIENVENIDO A / DRIVEBIT BTN5" | Espera dos pulsaciones del botón 5 para seleccionar y confirmar el modo 1 |
+| `MENU_MODO` | "BIENVENIDO A / DRIVE IT BTN5" | Espera dos pulsaciones del botón 5 para seleccionar y confirmar el modo 1 |
 | `MODO_CONFIRMADO` | "MODO 1 / CONFIRMADO" | Pausa de 1,2 s |
 | `MENU_DIFICULTAD` | "ELIJA NIVEL 1-4" | Los botones 1 a 4 eligen el nivel; repetir el mismo botón lo confirma |
 | `PREPARACION` | "INICIA EN 3 S" | Cuenta 3 s antes de empezar |
