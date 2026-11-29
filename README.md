@@ -47,7 +47,7 @@ Todo se integra en una consola de MDF con forma de puesto de conducción:
 | Modo | Descripción | Estado |
 |---|---|---|
 | **1. Reflejo (botones)** | Se enciende el LED de un botón al azar y el usuario debe presionarlo antes de que se agote el tiempo límite | **Implementado y probado en la FPGA** |
-| 2. Manejo | Órdenes de conducción en la LCD que se responden con volante y pedales | Bolque y plataforma construida : Pendiente Implementacion de la aplicacion en FPGA |
+| 2. Manejo | Órdenes de conducción en la LCD que se responden con volante y palanca de cambios con lectura de posicion por infrarojos | Bolque y plataforma construida : Pendiente Implementacion de la aplicacion en FPGA |
 
 ---
 
