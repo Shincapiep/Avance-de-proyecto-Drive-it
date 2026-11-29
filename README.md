@@ -289,11 +289,8 @@ Antes de pasar a la FPGA, se probó la lógica de reacción con un solo botón a
 
 **Video:** [Prueba con Arduino y un botón](https://drive.google.com/file/d/1WjhOY8R8WuB5cE1FQtvoX4--27GHmQXy/view?usp=sharing)
 
-### 7.2 Prueba de LCD y 6 botones en la FPGA
 
-El programa `sw/pruebas/prueba_lcd_botones.c` verificó por separado la LCD I2C y los seis botones: cada LED sigue a su botón y la LCD muestra cuáles están presionados (por ejemplo, `PULSADOS: 1-3---`).
-
-### 7.3 Modo 1 en la FPGA
+### 7.2 Modo 1 en la FPGA
 
 Funcionamiento completo del modo 1 en la Zybo Z7-10 con la LCD y los seis botones arcade.
 
